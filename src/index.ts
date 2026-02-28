@@ -7,3 +7,4 @@ app.get("/message", (c) => {
 });
 
 export default app;
+
